@@ -198,17 +198,17 @@ footer{padding:28px max(5vw,16px);display:grid;grid-template-columns:1fr 1fr;gap
 {
 const S=[
  {id:'product',nav:'Products · المنتجات',en:'Product Artistry',ar:'فن المنتجات',den:'Skincare, perfume, coffee and sweets, lit so you can see the texture.',dar:'عناية بالبشرة وعطور وقهوة وحلويات، بإضاءة تُظهر الملمس.',
-  items:['551','552','417','418','531','546','548','560','534']},
+  items:['551','552','469','471','472','417','418','531','546','560']},
  {id:'taste',nav:'Taste · أجواء',en:'Atmosphere & Taste',ar:'أجواء وتفاصيل',den:'Restaurant and café tables, shot from where the guest sits.',dar:'طاولات المطاعم والمقاهي كما يراها الضيف من مكانه.',
   items:['539','532','549','563','562','573','565','561','578','557']},
  {id:'moments',nav:'Moments · لحظات',en:'Cherished Moments',ar:'لحظات لا تُنسى',den:'Bridal showers, birthdays and the small details people want to keep.',dar:'حفلات العرائس وأعياد الميلاد، والتفاصيل الصغيرة التي يحب الناس أن يحتفظوا بها.',
-  items:['550','530','529','545','528','553']},
+  items:['461','462','550','463','464','465','548','530','529','545','475','476','477','528','553']},
  {id:'spaces',nav:'Spaces · أماكن',en:'Spaces & Aesthetics',ar:'جماليات وأماكن',den:'Riyadh at night, and the minarets and towers of Makkah and Madinah by day.',dar:'الرياض ليلاً، ومآذن مكة والمدينة وأبراجها نهاراً.',
-  items:['421','427','426','428','544','422','429','423','424','425','430','547','543','431','432','419','420','541']},
+  items:['421','466','470','473','427','426','428','544','422','429','423','424','425','430','547','543','431','432','419','420','541']},
  {id:'ugc',nav:'UGC · المحتوى',en:'Social Media & UGC Content',ar:'محتوى السوشيال ميديا',den:'Videos for perfume, skincare, restaurants and cafés, ready to post.',dar:'فيديوهات للعطور والعناية بالبشرة والمطاعم والمقاهي، جاهزة للنشر.',
-  vids:[['018','0:27','Amethyst perfume'],['030','2:45','Skincare & honey'],['028','0:38','Everyday gadget'],['029','0:44','Restaurant table'],['026','0:19','Bakery & kitchen'],['019','0:18','Burger spot'],['020','0:18','Garden breakfast'],['027','0:24','Outdoor greenery'],['017','0:03','Venue detail']]},
+  vids:[['018','0:27','Amethyst perfume'],['030','2:45','Skincare & honey'],['028','0:38','Everyday gadget'],['029','0:44','Restaurant table'],['026','0:19','Bakery & kitchen'],['019','0:18','Burger spot'],['020','0:18','Garden breakfast'],['027','0:24','Outdoor greenery'],['017','0:03','Venue detail'],['n15','0:24','Café pickup counter'],['n16','0:25','Makkah minarets'],['n17','0:26','Modern architecture'],['n18','0:24','Prophet\'s Mosque, Madinah'],['n19','0:32','KAFD Base nights'],['n20','0:36','Prime Cut restaurant']]},
  {id:'interiors',nav:'Interiors · الديكور',en:'Lifestyle, Interiors & Spaces',ar:'الأسلوب والمكان والديكور',den:'Café entrances, shopfronts, gardens and corners worth a second look.',dar:'مداخل مقاهٍ وواجهات محلات وحدائق، وزوايا تستحق نظرة ثانية.',
-  items:['537','538','540','533','535','554','536','567','569','555','577','564','572','568','571','570','558','559','566','574','576','575','556']}
+  items:['534','537','538','540','533','535','554','536','567','569','555','577','564','572','568','571','570','558','559','566','574','576','575','556']}
 ];
 const nav=document.getElementById('navlinks');
 nav.innerHTML=nav.innerHTML+S.map(s=>`<a href="#${s.id}">${s.nav}</a>`).join('');
